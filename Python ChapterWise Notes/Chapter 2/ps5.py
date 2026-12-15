@@ -1,0 +1,8 @@
+# Write a python program to find an average of two numbers entered by the user.
+# **** input lene pe str milta hai, hence uska typecast krna jaruri hai !!!
+
+a = int (input("enter a"))
+b = int (input("enter b"))
+
+avg = (a+b)/2
+print (avg)

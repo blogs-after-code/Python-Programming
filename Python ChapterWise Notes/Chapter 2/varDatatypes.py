@@ -1,0 +1,9 @@
+a = 30 # a is variable of type int
+b = 30.5 # b is variable of type float
+c = "Hello" # c is variable of type string
+d = True # d is variable of type boolean
+e = [1, 2, 3] # e is variable of type list
+f = (1, 2, 3) # f is variable of type tuple
+g = {1, 2, 3} # g is variable of type set
+h = {"a": 1, "b": 2} # h is variable of type dictionary     
+i = None # i is variable of type NoneType
